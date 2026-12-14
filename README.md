@@ -1,13 +1,16 @@
+<div align="center">
 
-# 🏗️ UML Relationships Guide
+# php-uml-relationships
 
+UML class relationships in PHP, with runnable examples for association, aggregation and composition.
 
-![UML Logo](https://img.shields.io/badge/UML-2.5-blue.svg)
-![PHP](https://img.shields.io/badge/PHP-8.0+-purple.svg)
-![Mermaid](https://img.shields.io/badge/Diagrams-Mermaid-green.svg)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![PHP](https://img.shields.io/badge/PHP-8.2%2B-777BB4?logo=php&logoColor=white)
+![Diagrams: Mermaid](https://img.shields.io/badge/diagrams-Mermaid-FF3670?logo=mermaid&logoColor=white)
 
-**A comprehensive guide to UML class relationships with PHP examples and interactive diagrams**
+</div>
 
+---
 
 ## 📖 Overview
 
